@@ -1,0 +1,33 @@
+#player{position:fixed;z-index:20;right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));margin-left:auto;max-width:340px;
+  background:linear-gradient(165deg,#4a1c18,#2a0d0d);border:1px solid #d9b77966;border-radius:22px;box-shadow:0 14px 40px #000b;line-height:1.2}
+.barra{display:flex;align-items:center;gap:.75rem;padding:8px 14px 8px 8px}
+#tocar{flex:0 0 46px;height:46px;border-radius:50%;background:var(--ouro);color:#2a0d0d;display:grid;place-items:center}
+#tocar svg{width:20px;height:20px}
+.i-pause{display:none}
+.tocando .i-play{display:none}
+.tocando .i-pause{display:block}
+#expandir{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:.5rem;text-align:left}
+.faixa{min-width:0}
+.faixa strong{display:block;font-weight:500;font-size:1.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.faixa small{display:block;font-size:.95rem;color:var(--rosa)}
+.eq{display:flex;align-items:flex-end;gap:3px;height:20px}
+.eq i{width:3px;height:100%;background:var(--ouro);transform-origin:bottom;transform:scaleY(.18)}
+.tocando .eq i{animation:eq .9s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:-.6s!important}.eq i:nth-child(3){animation-delay:-.25s!important}
+.eq i:nth-child(4){animation-delay:-.75s!important}.eq i:nth-child(5){animation-delay:-.4s!important}
+@keyframes eq{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+.painel{padding:18px 18px 4px;text-align:center}
+.vitrola{position:relative;width:190px;margin:0 auto 12px}
+.disco{width:160px;height:160px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle,var(--bordo) 0 29%,transparent 29.5%),repeating-radial-gradient(circle,#0c0708 0 2px,#201517 3px 4px);animation:girar 4s linear infinite paused}
+.disco svg{width:34px;height:17px;color:var(--ouro)}
+.tocando .disco{animation-play-state:running}
+@keyframes girar{to{rotate:360deg}}
+.braco{position:absolute;right:10px;top:0;width:5px;height:96px;background:linear-gradient(#e8d0a0,#9d7a44);border-radius:3px;transform-origin:50% 6px;rotate:-12deg;transition:rotate .8s}
+.braco::before{content:"";position:absolute;top:-5px;left:-6px;width:17px;height:17px;border-radius:50%;background:#c9a66a}
+.braco::after{content:"";position:absolute;bottom:-8px;left:-3px;width:11px;height:18px;border-radius:2px;background:#e8d0a0}
+.tocando .braco{rotate:24deg}
+#player input[type=range]{width:100%;accent-color:var(--ouro);height:28px}
+.tempos{display:flex;justify-content:space-between;font-size:.95rem;font-variant-numeric:tabular-nums}
+.volume{display:flex;align-items:center;gap:.75rem;font-size:1rem}
+.nota-ios{font-size:.95rem;color:var(--rosa)}
