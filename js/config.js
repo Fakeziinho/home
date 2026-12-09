@@ -5,7 +5,7 @@
 window.CONFIG = {
   nome: "Alessandra",
   nomeCompleto: "de Almeida Oliveira",   // deixe "" para mostrar só o primeiro nome
-  assinatura: "eu",                      // coloque seu nome ou apelido aqui
+  assinatura: "Wilton Lucas Santos Figueiredo",                      // coloque seu nome ou apelido aqui
 
   sonsDoEnvelope: true,                  // som suave de papel ao abrir
 
